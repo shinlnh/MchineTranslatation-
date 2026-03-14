@@ -1,0 +1,7 @@
+# Install PyTorch separately from the official CPU/CUDA wheel index.
+transformers==5.3.0
+datasets==4.4.0
+pandas==3.0.1
+sacrebleu==2.5.1
+sentencepiece==0.2.1
+tensorboard
